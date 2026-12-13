@@ -16,6 +16,10 @@ let messageTime = document.createElement("p");
 messageTime.classList.add("text-red-600", "text-sm", "mt-1");
  export function checkform(){ 
     let isValide = true;
+    message.textContent = "";
+messageCuisine.textContent = "";
+messageDifficulty.textContent = "";
+messageTime.textContent = "";
     if(recipeName.value.trim().length < 3 || recipeName.value.trim().length >60){
            isValide = false;
         message.textContent = "invalide";
